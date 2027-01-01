@@ -33,6 +33,6 @@
         "eslint-plugin-prettier": "5.5.7",
         "prettier": "3.10.1",
         "semantic-release": "25.0.9",
-        "tap": "21.8.1"
+        "tap": "21.8.2"
     }
 }
